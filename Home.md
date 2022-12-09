@@ -55,7 +55,15 @@ ng g c header - execute this and it creates 4 files header.component.html, heade
 	</div>
 </header>
 
+10. Create another component home  > ng g c home
 
+11. Add routes in app-routing.module.ts
+
+const routes: Routes = [
+  {path:'',component:HomeComponent}
+];
+
+12.  
 
 
  
