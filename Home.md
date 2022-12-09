@@ -39,7 +39,7 @@ ng g c header - execute this and it creates 4 files header.component.html, heade
 
 9. Add this generated (header.component.html )  i.e   app-header  in app.component.html and run ng s -o and check localhost:4200 to see if it works.
 
-10. Added below html content  in header.component.html
+   Added below html content  in header.component.html
 
 <header>
 
