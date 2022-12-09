@@ -57,13 +57,70 @@ ng g c header - execute this and it creates 4 files header.component.html, heade
 
 10. Create another component home  > ng g c home
 
+Router Configuration
+---------------------
+
 11. Add routes in app-routing.module.ts
 
 const routes: Routes = [
   {path:'',component:HomeComponent}
 ];
 
-12.  
+12. Now add app.component.html, since we have added HomeComponent in app-routing.module.ts; home.component.html is loaded.
+
+<router-outlet></router-outlet> 
+
+13. Add images in assets folder D:\learn_angular\food\foodorder\src\assets\
+
+14. create a service in folder structure services/food/food
+
+ng g s services\food\food
+
+15. In food service, services\food\food create a method that returns all strings
+
+getAll() : string[]{
+
+    return [
+      '/assets/f1.jpg',
+      '/assets/f2.jpg',
+      '/assets/f3.jpg',
+      '/assets/f4.jpg',
+      '/assets/f5.jpg',
+      '/assets/f6.jpg',
+      '/assets/f7.jpg',
+      '/assets/f8.jpg',
+      '/assets/f9.jpg',
+      '/assets/f10.jpg',
+      '/assets/f11.jpg'
+    ];
+
+16. Inject Food service in home component home\home.component.ts constructor
+
+    export class HomeComponent {
+
+  foods:string[]=[];
+
+  constructor(private fs:FoodService){
+
+  }
+
+  ngOnInit(): void{
+
+    this.foods=this.fs.getAll();
+
+  }
+
+17. Iterate foods array loaded in HomeComponent  in the home.component.html  (Please note older version of *ngFor throws error so used new version
+of *ngFor which has let i=index along with the syntax. 
+
+<ul>
+    <li *ngFor="let food of foods; let i = index">
+
+      <img src="{{food}}" alt="food images">
+    </li>
+  </ul>
+
+
 
 
  
