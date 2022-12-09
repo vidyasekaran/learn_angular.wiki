@@ -121,8 +121,65 @@ of *ngFor which has let i=index along with the syntax.
   </ul>
 
 
+18. add css style in /home/home.component.css
 
+19. create a folder in app -  app/shared/models and create a class named food.ts  which will have below detail
 
+export class Foods{
+    id!:number;
+    price!:number;
+    name!:string;
+    favorite:boolean = false;
+    star!:number;
+    tags?:string[];
+    imageUrl!:string;
+    cookTime!:string;
+    origins!:string[];
+}
+
+20. Now modify food.service.ts  getAll to return shared/models/food.ts model instead of string array.
+
+getAll() : Foods[]{
+
+    return [
+        {
+          id: 1,
+          name: 'Vegetable Pizza',
+          price: 9,
+          cookTime: '40-50',
+          favorite: false,
+          origins: ['Italy'],
+          star: 4.0,
+          imageUrl: '/assets/images/foods/f1.jpg',
+          tags: [ 'FastFood', 'Pizza', 'Lunch'],
+        },
  
+21. Modify HomeComponent to return shared models Food instead of String array.
 
+import { Foods } from './shared/models/food';
 
+export class HomeComponent {
+
+  foods:Foods[]=[];
+
+  constructor(private fs:FoodService){
+
+  }
+
+  ngOnInit(): void{
+
+    this.foods=this.fs.getAll();
+    
+
+  }
+
+22. Modify home.component.html img src from  string to food.imageUrl attribute
+
+<ul>
+    <li *ngFor="let food of foods" >
+<a>
+    <img src="{{food.imageUrl}}" alt="food images">
+</a>
+      
+    </li>
+  </ul>
