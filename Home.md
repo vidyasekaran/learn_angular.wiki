@@ -15,9 +15,8 @@ add script in the body section
 
  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
 
-
-
-
+6. In app.component.html add class="text-center" in the h1 and check http://localhost:4200 to see if it works...
+<h1 class="text-center"> Just a test to see if it works - hello</h1>
 
 
 in styles.css just add @import url('https://fonts.googleapis.com/css2?family=Crimson+Pro');
