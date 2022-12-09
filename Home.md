@@ -176,10 +176,15 @@ export class HomeComponent {
 22. Modify home.component.html img src from  string to food.imageUrl attribute
 
 `<ul>`
+
     `<li *ngFor="let food of foods" >`
+
 `<a>`
+
     `<img src="{{food.imageUrl}}" alt="food images">`
+
 `</a>`
       
     `</li>`
+
   `</ul>`
