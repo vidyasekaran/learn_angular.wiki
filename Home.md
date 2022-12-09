@@ -33,6 +33,31 @@ body{
 	font-size: 18px;
 }
 
+8. Generate a component
 
+ng g c header - execute this and it creates 4 files header.component.html, header.component.ts, header.compnent.css and header.component.spec.ts
+
+9. Add this generated (header.component.html )  i.e   app-header  in app.component.html and run ng s -o and check localhost:4200 to see if it works.
+
+10. Added below html content  in header.component.html
+
+<header>
+
+	<div class="container">
+	     	<a href="#" routerLink="/" class="logo"> TC Food Corner!</a>
+		<nav>
+		   <ul>
+			<li> 
+			    <a href="">Cart</a>
+			</li>
+		   </ul>
+		</nav>
+	</div>
+</header>
+
+
+
+
+ 
 
 
