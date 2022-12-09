@@ -1,4 +1,6 @@
-am creating a food order app using angular
+Angular project  ( learning from [Testy Codeiz] (https://www.youtube.com/@TestyCodiez))
+
+learn_angular\food\foodorder > 
 
 1. Install npm in windows.
 2. Created a folder D:\learn_angular\food then cd into it and install angular  cli by type  >  angular -g @angular/cli
@@ -19,14 +21,18 @@ add script in the body section
 <h1 class="text-center"> Just a test to see if it works - hello</h1>
 
 
-in styles.css just add @import url('https://fonts.googleapis.com/css2?family=Crimson+Pro');
+7. in styles.css you can add bootstrap styles 
+
+*{
+	box-sizing: border-box;
+}
+
+body{
+	margin: 0;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 18px;
+}
 
 
-
-Angular project file details ( learning from [Testy Codeiz] (https://www.youtube.com/@TestyCodiez))
-
-learn_angular\food\foodorder > 
-
-node_modules - 3rd party libraries present such as bootstrap 
 
 
