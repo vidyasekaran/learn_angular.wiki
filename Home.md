@@ -1,4 +1,6 @@
-Angular project  ( learning from [Testy Codeiz] (https://www.youtube.com/@TestyCodiez))
+Angular project  ( learning from [Testy Codeiz] (https://www.youtube.com/@TestyCodiez)) 
+
+--> Start from https://www.youtube.com/watch?v=TKN3Xoj7CEY&list=PLkRbQrkhCOKjQ-JGZfCu8kgx4jMll9qtJ&index=9 (Adding food details to card)
 
 learn_angular\food\foodorder > 
 
