@@ -114,7 +114,7 @@ getAll() : string[]{
 of *ngFor which has let i=index along with the syntax. 
 
 <ul>
-    <li *ngFor="let food of foods; let i = index">
+    <li *ngFor="let food of foods">
 
       <img src="{{food}}" alt="food images">
     </li>
