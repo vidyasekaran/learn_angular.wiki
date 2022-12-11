@@ -17,7 +17,7 @@ root/guru
 vidguru/guru
 
 service : Mysql@localhost:3306
-user    : root
-password: guru
+user    : 
+password: 
 
 
