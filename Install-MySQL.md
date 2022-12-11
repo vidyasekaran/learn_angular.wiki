@@ -16,5 +16,8 @@ While installing it shows failing install - mysql for visual studio and mysql
 root/guru
 vidguru/guru
 
+service : Mysql@localhost:3306
+user    : root
+password: guru
 
 
