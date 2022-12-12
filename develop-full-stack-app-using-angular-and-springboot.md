@@ -113,3 +113,46 @@ employees : Employee[] =[
 
 8. Configure routing and navigation (Start from  Spring Boot CRUD Full Stack App - 12 - Routing and Navigation in Angular App)
 
+
+# Manually configure routing
+
+1. include <base href="/" > in index.html
+
+2. In app-routing.module.ts inside @NgModule we need to include below
+
+define route where each route is a definition of javscript object.
+
+2 properties string , component : which specifies what component our application
+needs to display for this particular 'employees' path
+
+import { RouterModule, Routes } from '@angular/router';
+
+const routes: Routes = [{
+
+/* 2 properties string , component : which specifies what component our application
+needs to display for this particular 'employees' path */
+
+{path:'employees', component: EmployeeListComponent},
+{path: ' ', redirectTo: 'employees', pathMatch:'full'}
+}];
+
+@NgModule({
+  imports: [RouterModule.forRoot(routes)],
+  exports: [RouterModule]
+})
+
+
+3. Include AppRoutingModule  in app.module.ts
+
+imports: [
+    BrowserModule,
+    AppRoutingModule,
+    HttpClientModule
+  ],
+
+4. add custom tag in app.component.html
+
+<app-employee-list></app-employee-list>
+
+
+
