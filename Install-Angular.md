@@ -34,3 +34,6 @@ https://stackoverflow.com/questions/72492693/angular-error-you-need-to-specify-a
 
 g. for more details on angular cli commands refer - https://angular.io/cli
 
+h. now install bootstrap > npm install bootstrap --save
+
+i. 
