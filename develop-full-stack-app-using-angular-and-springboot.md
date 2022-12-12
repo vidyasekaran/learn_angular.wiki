@@ -49,13 +49,16 @@ we have root component **AppComponent ** (we need to mandatorily have 1 and opti
 **src/app/app-routing.module.ts** - has routing detail of our angular application.
 
 
-Angular application flow
+### Angular application flow
 
 1. **main.ts** which bootstrap and kickstart --> **AppModule** (./app/app.module')  --> which in turn bootstrap and kickstart --> bootstrap: [AppComponent]  -> which has attribute   **title  ** which gets rendered in  app.component.html.
 
 
-In our application we are going to create 4 components - CreateEmployee, EmployeeList, UpdateEmployee, EmployeeDetails component each represent a 
-functionality and a employee service uses HttpClient (has common logic such as **employee login** ) which is used by any of the components. 
+2. We are going to develop our application (angular-frontendv1) in which it has 4 components - CreateEmployee, EmployeeList, UpdateEmployee, EmployeeDetails component each represent a functionality and we also create a springboot **Employee service application** we use HttpClient from 
+angular and invoke this springboot Employee Service which (has common logic such as **employee login** ) which is used by any of the components. 
 
 
-angular-frontendv1   - 4 components and 
+angular-frontendv1   - 4 components (CreateEmployee, EmployeeList, UpdateEmployee, EmployeeDetails) which access   **EmployeeService** (spring boot app we develop which uses spring data jpa which internally uses hiberate for CRUD Operation). 
+
+
+3. In our application angular-frontendv1 we are going to use routing to route request. 
