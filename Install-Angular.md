@@ -36,8 +36,8 @@ https://stackoverflow.com/questions/72492693/angular-error-you-need-to-specify-a
 g. for more details on angular cli commands refer - https://angular.io/cli
 
 h. now install bootstrap > npm install bootstrap --save  (go angular.js in angular project see an entry of bootstrap here) or you can
-also add bootstrap in  styles.css --> @import  "~bootstrap/dist/css/bootstrap.min.css"
+also add bootstrap in  **styles.css** --> @import  "~bootstrap/dist/css/bootstrap.min.css"
 
-i. you can also install bootstrap by going to https://www.bootstrapcdn.com/ and copy the link in  index.html 
+i. you can also install bootstrap by going to https://www.bootstrapcdn.com/ and copy the link in  **index.htm**l 
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
