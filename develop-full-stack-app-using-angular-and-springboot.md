@@ -64,4 +64,52 @@ So we will create 4 components, a service and configure routing.
 
 1. Add Bootstrap 4 in Angular App (angular-frontendv1 > npm install bootstrap --save and in styles.css insert - @import "~bootstrap/dist/css/bootstrap.min.css";).
 
-2. 
+2. Creating a TypeScript Employee model to hold response (ng g class employee).
+
+3. Create employee list component (ng g c employee-list) - which creates a employee-list component and also update app.module.ts file.
+
+inside We have 4 file  
+
+employee-list.component.css - private css which is applicable only for  employee-list component and applied to  employee-list.component.html
+employee-list.component.ts -  Anotated with @Component decorater which process the data and process data this component has 3 attributes
+
+@Component({
+  selector: 'app-employee-list',  (this **selector **we use as a **custom html** which can be used from **app.component.html** which is replaced in runtime by **templateUrl** and applies **styleUrls**
+  templateUrl: './employee-list.component.html',
+  styleUrls: ['./employee-list.component.css']
+})
+
+NOTE : we can add <app-employee-list>   in   app.component.html which loads index.html and also app-employee-list.component.html. We can 
+show list of employee using this  app-employee-list but we have fetch and process data in app-employee-list.ts and then access the employee list
+in app-employee-list.html.
+
+employee-list.component.html - employee-list components template file 
+employee-list.component.spec.ts - test class which have test cases.
+
+4. Create a employee service >  ng g s employee creates a employee service which is annotated with @Injectable  meaning we can use it anywhere
+
+5. In app.module.ts  include   HttpClientModule import array and also import it from import {HttpClientModule} from '@angular/common/http';
+
+6. Inject the HttpClient in  EmployeeService.ts and instantiate constructor and also write a getEmployeeList as below.
+
+   import { HttpClient } from '@angular/common/http';
+
+   EmployeeService {
+
+  constructor(private httpClient : HttpClient) { }
+
+     getEmployeeList() : Observable<Employee[]>
+  {
+
+    this.httpClient.get<Employee[]>(`${this.baseURL}`);
+  }
+
+
+7. Invoke getEmployeeList  from EmployeeListComponent like below hower you need to initialize **employees **object else you get error.
+
+employees : Employee[] =[
+    {id:0,firstName:'',lastName:'',emailId:''}
+  ]
+
+8. Configure routing and navigation (Start from  Spring Boot CRUD Full Stack App - 12 - Routing and Navigation in Angular App)
+
