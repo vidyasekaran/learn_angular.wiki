@@ -259,3 +259,4 @@ matches the app-routing.module.ts path and it updates the database and return th
     this.router.navigate(['/employees']);
   }
 
+start from Angular 10 + Spring Boot CRUD Full Stack App - 20
