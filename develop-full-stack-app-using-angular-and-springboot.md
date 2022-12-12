@@ -164,4 +164,47 @@ imports: [
 <router-outlet></router-outlet>
 
 
+Configure Navigation - when we click on a record it should show some details
+
+To route to any page you need to add below steps Refer : CreateEmployeeComponent
+
+
+1. import { Router } from '@angular/router';
+2. load it in constructor constructor(private employeeService : EmployeeService, private router : Router){
+3. write a method
+
+gotoEmployeeList(){
+    this.router.navigate(['/employees']);
+  }
+
+4. invoke the above method to go /employees 
+
+Make sure the path is configured in app-routing-module.ts
+
+const routes: Routes = [
+  
+  {path: 'employees', component : EmployeeListComponent},
+
+  {path: ' ', redirectTo: 'employees', pathMatch:'full'},
+
+  {path: 'create-employee', component : CreateEmployeeComponent}
+];
+
+From html if you want to go to specific route refer : app.component.html
+
+<li class = "nav-item">
+            <a routerLink="create-employee" routerLinkActive="active" class="nav-link" >Add Employee</a>
+        </li>
+
+
+Make sure app.routing.module.ts should have create-employee
+
+const routes: Routes = [
+  
+  {path: 'employees', component : EmployeeListComponent},
+
+  {path: ' ', redirectTo: 'employees', pathMatch:'full'},
+
+  {path: 'create-employee', component : CreateEmployeeComponent}
+];
 
