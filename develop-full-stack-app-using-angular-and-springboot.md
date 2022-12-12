@@ -164,7 +164,7 @@ imports: [
 <router-outlet></router-outlet>
 
 
-Configure Navigation - when we click on a record it should show some details
+# Configure Navigation - when we click on a record it should show some details
 
 To route to any page you need to add below steps Refer : CreateEmployeeComponent
 
@@ -216,7 +216,7 @@ ng g c update-employee
 
 1. inject activated route in constructor
 
-constructor(private employeeService : EmployeeService, private route : ActivatedRoute){
+constructor(private employeeService : EmployeeService, private route : ActivatedRoute,private router: Router){
 
   }
 
@@ -228,5 +228,34 @@ ngOnInit(): void {
    this.employeeService.getEmployeeById(this.id);
   }
 
+3. Add routes in app-routing.module.ts
 
+{path: 'update-employee', component : UpdateEmployeeComponent}
+
+4. Write a method  updateEmployee in employeeService
+
+updateEmployee(id:number, employee:Employee) : Observable<Object>{
+
+    return this.httpClient.put(`${this.baseURL}/${id}`,employee);
+  }
+
+
+5. Also create update-employee.component.html where we have a submit button when clicked inivokes  **onSubmit  **in  update-employee.component.ts
+   it invokes this.employeeService.updateEmployee defined in step 4 this updateEmployee which invokes http://localhost:8080/api/v1/employees/id as it
+matches the app-routing.module.ts path and it updates the database and return the employee updated ({path: 'update-employee/:id', component: UpdateEmployeeComponent}) after which update-employee.component.ts. onSubmit next statement invokes this.goToEmployeeList(); and shows all the record including this updated record.
+
+<form (ngSubmit) = "onSubmit()">
+
+ <button class = "btn btn-success" type ="submit">Submit</button>
+
+  **onSubmit**(){
+    this.employeeService.updateEmployee(this.id, this.employee).subscribe( data =>{
+      this.goToEmployeeList();
+    }
+    , error => console.log(error));
+  }
+
+  goToEmployeeList(){
+    this.router.navigate(['/employees']);
+  }
 
