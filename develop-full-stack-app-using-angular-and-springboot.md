@@ -150,9 +150,10 @@ imports: [
     HttpClientModule
   ],
 
-4. add custom tag in app.component.html
 
-<app-employee-list></app-employee-list>
+4. add <router-outlet> tag in app.component.html
+
+<router-outlet></router-outlet>
 
 
 
