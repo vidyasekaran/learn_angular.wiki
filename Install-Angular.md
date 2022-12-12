@@ -32,5 +32,5 @@ OS: win32 x64
 
 https://stackoverflow.com/questions/72492693/angular-error-you-need-to-specify-a-command-before-moving-on-use-help-to
 
-
+g. for more details on angular cli commands refer - https://angular.io/cli
 
