@@ -5,4 +5,26 @@ a. Install node from - https://nodejs.org/en/download/ ( i installed v19.2.0)
 
 b. Check its versions node node -v, npm -v 
 
-c.To install angular cli - npm install -g @angular/cli
+c. To install angular cli - npm install -g @angular/cli
+
+
+e. When i checked  version of ng i got below error
+
+D:\learn_angular\FullStack\Angular-10-Spring-Boot-CRUD-Full-Stack-App\angular-frontend>ng --version
+Node.js version v19.2.0 detected.
+Odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/releases/.
+Error: You need to specify a command before moving on. Use '--help' to view the available commands.
+
+f. I removed ng and reinstalled using 
+
+npm uninstall -g @angular/cli 
+npm install -g @angular/cli
+
+Use below to check it angular cli version :
+
+ng version | ng v 
+
+https://stackoverflow.com/questions/72492693/angular-error-you-need-to-specify-a-command-before-moving-on-use-help-to
+
+
+
