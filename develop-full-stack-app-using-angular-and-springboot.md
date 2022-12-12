@@ -208,3 +208,25 @@ const routes: Routes = [
   {path: 'create-employee', component : CreateEmployeeComponent}
 ];
 
+# Create update Employee component
+
+ng g c update-employee 
+
+# How to get id from particular route refer update-employee.component.ts
+
+1. inject activated route in constructor
+
+constructor(private employeeService : EmployeeService, private route : ActivatedRoute){
+
+  }
+
+2. use ActivatedRoute  to get id like  this.route.snapshot.params['id']
+
+ngOnInit(): void {
+
+    this.id = this.route.snapshot.params['id'];
+   this.employeeService.getEmployeeById(this.id);
+  }
+
+
+
