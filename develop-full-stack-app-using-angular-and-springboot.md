@@ -1,5 +1,4 @@
-Followed below youtube channel and its git 
-
+Followed below youtube channel javaguides Angular 10 + Spring Boot CRUD Full Stack App  its git 
 
 https://github.com/RameshMF/Angular-10-Spring-Boot-CRUD-Full-Stack-App
 
@@ -55,4 +54,8 @@ Angular application flow
 1. **main.ts** which bootstrap and kickstart --> **AppModule** (./app/app.module')  --> which in turn bootstrap and kickstart --> bootstrap: [AppComponent]  -> which has attribute   **title  ** which gets rendered in  app.component.html.
 
 
+In our application we are going to create 4 components - CreateEmployee, EmployeeList, UpdateEmployee, EmployeeDetails component each represent a 
+functionality and a employee service uses HttpClient (has common logic such as **employee login** ) which is used by any of the components. 
 
+
+angular-frontendv1   - 4 components and 
