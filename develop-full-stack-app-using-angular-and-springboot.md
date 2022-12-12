@@ -114,7 +114,7 @@ employees : Employee[] =[
 8. Configure routing and navigation (Start from  Spring Boot CRUD Full Stack App - 12 - Routing and Navigation in Angular App)
 
 
-Manually configure routing
+# Manually configure routing
 
 3 files to be touched to add routing app-routing.module.ts, app.module.ts and app.component.html
 
