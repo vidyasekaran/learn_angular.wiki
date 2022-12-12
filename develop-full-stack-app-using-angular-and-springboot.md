@@ -54,11 +54,14 @@ we have root component **AppComponent ** (we need to mandatorily have 1 and opti
 1. **main.ts** which bootstrap and kickstart --> **AppModule** (./app/app.module')  --> which in turn bootstrap and kickstart --> bootstrap: [AppComponent]  -> which has attribute   **title  ** which gets rendered in  app.component.html.
 
 
-2. We are going to develop our application (angular-frontendv1) in which it has 4 components - CreateEmployee, EmployeeList, UpdateEmployee, EmployeeDetails component each represent a functionality and we also create a springboot **Employee service application** we use HttpClient from 
-angular and invoke this springboot Employee Service which (has common logic such as **employee login** ) which is used by any of the components. 
+2. We are going to develop our application (angular-frontendv1) in which it has 4 components - CreateEmployee, EmployeeList, UpdateEmployee, EmployeeDetails component each represent a functionality and we also create a **Employee service ** in which we use HttpClient this Employee Service which (has common logic such as **employee login** ) which is used by any of the components. 
 
-
-angular-frontendv1   - 4 components (CreateEmployee, EmployeeList, UpdateEmployee, EmployeeDetails) which access   **EmployeeService** (spring boot app we develop which uses spring data jpa which internally uses hiberate for CRUD Operation). 
-
+3. We create a typescript model class Employee to hold the response if we invoke and employee web service. 
 
 3. In our application angular-frontendv1 we are going to use routing to route request. 
+
+So we will create 4 components, a service and configure routing.
+
+1. Add Bootstrap 4 in Angular App (angular-frontendv1 > npm install bootstrap --save and in styles.css insert - @import "~bootstrap/dist/css/bootstrap.min.css";).
+
+2. 
