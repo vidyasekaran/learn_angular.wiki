@@ -114,7 +114,16 @@ employees : Employee[] =[
 8. Configure routing and navigation (Start from  Spring Boot CRUD Full Stack App - 12 - Routing and Navigation in Angular App)
 
 
-# Manually configure routing
+Manually configure routing
+
+3 files to be touched to add routing app-routing.module.ts, app.module.ts and app.component.html
+
+app-routing.module.ts - add 2 paths in Routes employees and empty redirect
+
+app.module.ts  - take class name AppRoutingModule from app-routing.module.ts and add it in imports of app.module.ts
+
+app.component.html - include  <router-outlet></router-outlet> in it.
+
 
 1. include <base href="/" > in index.html
 
@@ -150,8 +159,7 @@ imports: [
     HttpClientModule
   ],
 
-
-4. add <router-outlet> tag in app.component.html
+4. add custom tag in app.component.html
 
 <router-outlet></router-outlet>
 
