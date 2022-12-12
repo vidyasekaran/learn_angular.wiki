@@ -22,7 +22,13 @@ npm install -g @angular/cli
 
 Use below to check it angular cli version :
 
-ng version | ng v 
+ng version | ng v and got below versions for cli, node and npm package managers versions.
+
+Angular CLI: 15.0.3
+Node: 19.2.0 (Unsupported)
+Package Manager: npm 9.1.3
+OS: win32 x64
+
 
 https://stackoverflow.com/questions/72492693/angular-error-you-need-to-specify-a-command-before-moving-on-use-help-to
 
