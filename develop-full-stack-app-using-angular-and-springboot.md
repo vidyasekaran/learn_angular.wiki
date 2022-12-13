@@ -255,6 +255,7 @@ matches the app-routing.module.ts path and it updates the database and return th
     , error => console.log(error));
   }
 
+  // you need to have a component to load only then you can use  navigate 
   goToEmployeeList(){
     this.router.navigate(['/employees']);  // router is used to redirect or navigate control to other page.
   }
