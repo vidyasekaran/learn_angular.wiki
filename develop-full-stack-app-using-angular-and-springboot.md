@@ -214,7 +214,7 @@ ng g c update-employee
 
 # How to get id from particular route refer update-employee.component.ts
 
-1. inject activated route in constructor
+1. inject activated route in constructor (Activated route is used to read value from the URL)
 
 constructor(private employeeService : EmployeeService, private route : ActivatedRoute,private router: Router){
 
@@ -256,7 +256,7 @@ matches the app-routing.module.ts path and it updates the database and return th
   }
 
   goToEmployeeList(){
-    this.router.navigate(['/employees']);
+    this.router.navigate(['/employees']);  // router is used to redirect or navigate control to other page.
   }
 
 start from Angular 10 + Spring Boot CRUD Full Stack App - 20
