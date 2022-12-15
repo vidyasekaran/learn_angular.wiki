@@ -11,3 +11,11 @@ Bootstrap 5 Crash Course
 
  https://www.youtube.com/watch?v=Jyvffr3aCp0
 
+3. Cheat sheet for easy reference 
+
+https://getbootstrap.com/docs/5.0/examples/cheatsheet/
+
+4. Complete bootstrap reference with example
+
+https://getbootstrap.com/docs/5.0/getting-started/introduction/
+
