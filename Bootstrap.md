@@ -19,3 +19,7 @@ https://getbootstrap.com/docs/5.0/examples/cheatsheet/
 
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
 
+5. Learn css 
+
+https://youtu.be/1PnVor36_40
+
