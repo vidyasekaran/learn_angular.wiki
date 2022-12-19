@@ -27,6 +27,8 @@ https://youtu.be/1PnVor36_40
 
 https://www.bootstrapdash.com/blog/building-a-simple-web-page-with-bootstrap-5
 
+https://www.geeksforgeeks.org/create-a-single-page-responsive-website-using-bootstrap/
+
 
 
 
