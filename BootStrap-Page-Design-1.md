@@ -62,9 +62,28 @@ You can create different sections with in html body and in each section you can 
 the css for these are
 
 
-
-
-
-
-
 # BootStrap classes
+-------------------
+
+Reference : https://getbootstrap.com/docs/5.0/components/navbar/
+
+* Navbars require a wrapping .navbar with .navbar-expand{-sm|-md|-lg|-xl|-xxl} for responsive collapsing and [color scheme] 
+  (https://getbootstrap.com/docs/5.0/components/navbar/#color-schemes) classes.
+
+* Navbars and their contents are fluid by default. Change the [container](https://getbootstrap.com/docs/5.0/components/navbar/#containers)
+  to limit their horizontal width in different ways.
+
+* Use our [spacing](https://getbootstrap.com/docs/5.0/utilities/spacing/) and [flex](https://getbootstrap.com/docs/5.0/utilities/flex/) 
+  utility classes for controlling spacing and alignment within navbars.
+
+Horizontal centering
+
+Additionally, Bootstrap also includes an .mx-auto class for horizontally centering fixed-width block level content—that is, content that has display: block and a width set—by setting the horizontal margins to auto.
+
+<div class="d-flex p-2 bd-highlight">I'm a flexbox container!</div>
+
+
+
+
+
+
