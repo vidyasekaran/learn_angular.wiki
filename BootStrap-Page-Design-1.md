@@ -151,3 +151,15 @@ lg (for laptops and desktops - screens equal to or greater than 1200px wide)
 
 The classes above can be combined to create more dynamic and flexible layouts.
 
+First; create a row (<div class="row">). Then, add the desired number of columns (tags with appropriate .col-*-* classes). 
+Note that numbers in .col-*-* should always add up to 12 for each row.
+
+
+Two Unequal Columns
+
+<div class="row">
+  <div class="col-sm-4">.col-sm-4</div>
+  <div class="col-sm-8">.col-sm-8</div>
+</div>
+
+
