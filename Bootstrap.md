@@ -34,6 +34,16 @@ https://www.geeksforgeeks.org/create-a-single-page-responsive-website-using-boot
 
 https://www.youtube.com/watch?v=CxXogNTXJCs
 
+1. Create a holder and index.html and style.css files
 
+images  - folder
+index.html 
+style.css
+
+2. go to https://getbootstrap.com/docs/4.3/getting-started/introduction/  and copy paste it in index.html
+
+3. Link css in html -  <link rel="stylesheet" href="./style.css" />
+
+4. 
 
 
