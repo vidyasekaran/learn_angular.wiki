@@ -80,8 +80,3 @@ Ex:   {{password}}
 
       {{getName()}}
 
-
-Reference for Reactive Forms
-----------------------------
-
-https://angular.io/guide/reactive-forms
