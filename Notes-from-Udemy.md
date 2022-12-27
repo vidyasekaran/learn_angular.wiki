@@ -170,7 +170,9 @@ import {FormGroup, FormControl, Validator, Validators} from '@angular/forms'
 
 <div>
     
-     <button [disabled]="loginForm.invalid"> Login </button>
+      <button [disabled] ="!(length && (useLength.value && ( useLetter.value || useNumber.value || useSymbols.value)))" 
+       (click)="onButtonClick()">Generate</button>
+
 </div>
 </form>
 
