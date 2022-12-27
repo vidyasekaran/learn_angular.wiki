@@ -68,6 +68,13 @@ Lets Use Reactive Forms for above code
 
 Refer : https://www.youtube.com/watch?v=8k4ctDmVn7w
 
+Lets add validation to our code
+--------------------------------
+
+https://www.youtube.com/watch?v=44PZFXaUa0U
+
+
+
 Make below changes
 -------------------
 
