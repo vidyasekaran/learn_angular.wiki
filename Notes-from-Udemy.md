@@ -63,6 +63,10 @@ useLength = new FormControl("");  --> app.component.ts
 <input (input) = "onChangeLength()" type="text" [formControl]="useLength"/>  --> app.component.html
 
 
+Lets Use Reactive Forms for above code
+--------------------------------------
+
+Refer : https://www.youtube.com/watch?v=8k4ctDmVn7w
 
 
 What we Learnt :
