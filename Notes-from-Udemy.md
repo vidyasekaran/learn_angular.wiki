@@ -68,13 +68,6 @@ Lets Use Reactive Forms for above code
 
 Refer : https://www.youtube.com/watch?v=8k4ctDmVn7w
 
-Lets add validation to our code
---------------------------------
-
-https://www.youtube.com/watch?v=44PZFXaUa0U
-
-
-
 Make below changes
 -------------------
 
@@ -121,6 +114,65 @@ loginUser()
     </div>
 
 
+Lets add validation to our code
+--------------------------------
+
+https://www.youtube.com/watch?v=44PZFXaUa0U
+
+
+For adding validators inlude validator in import and formcontrol in  ts file
+
+
+1. 
+
+import {FormGroup, FormControl, Validator, Validators} from '@angular/forms'
+
+2. 
+
+  loginForm=new FormGroup({
+
+    email: new FormControl('',[Validators.required, Validators.email]),
+    password: new FormControl('',[Validators.required, Validators.minLength(8)]),
+    })
+
+
+
+3.  add  getters  -    
+
+     get email()
+    {
+      return this.loginForm.get('email');
+    }
+
+    get password(){
+
+      return this.loginForm.get('password');
+    }
+
+
+4.  add in app.component.html
+
+     <form [formGroup]="loginForm" (ngSubmit)="loginUser()">
+<div>
+    <label>Enter Email id : </label>
+	<input type="text" placeholder="enter email" formControlName="email">
+    <span style="color: red;" *ngIf="email && email.invalid && email.touched"> This Email filed is not valid </span>
+    <br>
+    <br>
+</div>
+
+
+<div>
+    <label>Enter Password : </label>
+	<input type="password" placeholder="enter password" formControlName="password">
+    <span style="color: red;" *ngIf="password && password.invalid && password.touched"> This Email filed is not valid </span>
+</div>
+
+<div>
+    
+     <button [disabled]="loginForm.invalid"> Login </button>
+</div>
+</form>
 
 
 
