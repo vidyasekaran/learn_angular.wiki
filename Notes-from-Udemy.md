@@ -23,9 +23,8 @@ Print plain information
 {{password}}
 
 
-Add Event to checkbox - use Event Binding syntax -- (change)
+### Add Event to checkbox and textbox - use reactive forms
 
-<input (change)="onChangeUseLetters()" type="checkbox" />
 
 To add change event for checkbox you need use reactive forms
 
@@ -40,17 +39,24 @@ app.component.ts
 ----------------
 
 import { FormControl } from '@angular/forms';
- useLetter = new FormControl(false);
+useLetter = new FormControl(false);
 
 
 app.component.html
 ------------------
 
+**For Checkbox**
+
 <div>
   <label >Use Letters </label>
   <input type="checkbox" [formControl]="useLetter"/>
-
 </div>
+
+**For Textbox**
+
+useLength = new FormControl("");  --> app.component.ts
+
+<input (input) = "onChangeLength()" type="text" [formControl]="useLength"/>  --> app.component.html
 
 
 
