@@ -68,6 +68,55 @@ Lets Use Reactive Forms for above code
 
 Refer : https://www.youtube.com/watch?v=8k4ctDmVn7w
 
+Make below changes
+-------------------
+
+**app.module.ts**
+--------------
+
+import  ReactiveFormsModule and add it in imports array also
+import { ReactiveFormsModule } from '@angular/forms';
+
+
+**app.component.ts**
+----------------
+
+import {FormGroup, FormControl, FormControlName} from '@angular/forms'
+
+
+loginForm=new FormGroup({
+
+    user: new FormControl(''),
+    password: new FormControl(''),
+})
+
+loginUser()
+{
+   console.warn(this.loginForm);
+}
+
+
+**app.component.html**
+------------------
+
+<form [formGroup]="loginForm" (ngSubmit)="loginUser">
+
+    <div>
+    	<input type="text" placeholder="enter name" formControlName="user">
+    </div>
+
+    <div>
+    	<input type="password" placeholder="enter password" formControlName="password">
+    </div>
+
+    <div>
+        <button> Login </button>
+    </div>
+
+
+
+
+
 
 What we Learnt :
 ----------------
