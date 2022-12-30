@@ -204,3 +204,20 @@ Ex:   {{password}}
 
       {{getName()}}
 
+
+# Structural Directives
+
+Used to conditionally show or hide a html component. Directives are little bit of extra attributes inside our html templates 3 types are there 
+
+2 are structural directives - changing structure of template   *ngIf ="" 
+      
+     atribute directives  - changing the properties of html element it gets applied to   ex:  <label appStrikeThrough><input type="checkbox" /> Use Letters </label>
+
+
+       
+
+
+usage : <div class="box" *ngIf="password">  -- goes inside .ts file and checks the password attribute to see if a value is present or not  
+           <label>Your password</label>        if a value is present it is true if not it is false.
+           <input class="input" [value]="password" />
+        </div>
