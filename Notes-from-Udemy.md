@@ -222,8 +222,8 @@ usage : <div class="box" *ngIf="password">  -- goes inside .ts file and checks t
            <input class="input" [value]="password" />
         </div>
 
-# Whenever we want to capture the event triggered in html element we need to use $event.target.value
+### Whenever we want to capture the event triggered in html element we need to use $event.target.value
 
-<div class="field">
+'<div class="field">
    <input class="input" (input) ="onInput($event.target.value)" />
-</div>
+</div>'
