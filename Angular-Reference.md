@@ -275,6 +275,46 @@ The event binding, (newItemEvent)='addItem($event)', connects the event in the c
 </ul>
  
 
+# Communicating with backend services using HTTP
+
+1. import { HttpClientModule } from '@angular/common/http';
+
+2. Add HttpClientModule in imports
+
+3. In any service import and inject httpclient and rxjs and observables as its used by httpclient
+
+import { Observable, throwError } from 'rxjs';
+import { catchError, retry } from 'rxjs/operators';
+import { HttpClient } from '@angular/common/http';
+
+constructor(private http: HttpClient)
+
+4. Use http get to fetch data
+
+configUrl = 'assets/config.json';
+
+getConfig() {
+  return this.http.get<Config>(this.configUrl);
+}
+
+5. Because the service method returns an Observable of configuration data, 
+the component subscribes to the method's return value. The subscription 
+callback performs minimal post-processing. It copies the data fields 
+into the component's config object, which is data-bound in the component 
+template for display.
+
+showConfig() {
+  this.configService.getConfig()
+    .subscribe((data: Config) => this.config = {
+        heroesUrl: data.heroesUrl,
+        textfile:  data.textfile,
+        date: data.date,
+    });
+}
+
+
+
+ 
 
 
 What we Learnt :
@@ -326,3 +366,4 @@ usage : <div class="box" *ngIf="password">  -- goes inside .ts file and checks t
 '<div class="field">
    <input class="input" (input) ="onInput($event.target.value)" />
 </div>'
+
