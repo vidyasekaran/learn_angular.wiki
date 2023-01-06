@@ -315,6 +315,13 @@ showConfig() {
 }
 
 
+Invoke WikiPedia Service reference
+---------------------------------
+
+https://www.angularjswiki.com/httpclient/get/
+
+
+
 
  
 
