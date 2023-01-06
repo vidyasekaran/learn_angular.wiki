@@ -177,10 +177,50 @@ import {FormGroup, FormControl, Validator, Validators} from '@angular/forms'
 </form>
 
 
+# Parent to Child Communication
+
+### Child configuration
+
+Please note you need to use same  attribute name  in  child (ts) - @ Input **item  **and in parent (html) <app-item-detail **[item]**="currentItem"></app-item-detail>
+
+1. Configuring the child component in .ts  
+
+import { Component,Input } from '@angular/core';
+
+export class ItemDetailComponent {
+
+@ Input item = '';
+
+}
+
+2. Next, in the child component template, add the following: 
+
+<p>
+  Today's item: {{item}}
+</p>
+
+# Configuring the parent component
+
+1. Use the child's selector in src/app/app.component.html , as a directive within the parent component template
+
+<app-item-detail [item]="currentItem"></app-item-detail>
+
+2. In the parent component class, designate a value for **currentItem**
+
+export class AppComponent {
+  currentItem = 'Television';
+}
+
+
+
+
+
+
 
 
 What we Learnt :
 ----------------
+
 
 
 1. How to react to events
