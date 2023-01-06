@@ -212,9 +212,68 @@ export class AppComponent {
 }
 
 
+# Child to Parent communication
+
+https://angular.io/guide/inputs-outputs
+
+### Child configuration
+
+The child adds an item in parents .ts list and paren
+
+newItemEvent - this name should be same in child @Output and parent <app-item-output (newItemEvent)="addItem($event)"></app-item-output>
 
 
+1. Configuring the child's template
 
+The following example features an <input> where a user can enter a value and click a <button> that raises an event. 
+The EventEmitter then relays the data to the parent component.
+
+<label for="item-input">Add an item:</label>
+<input type="text" id="item-input" #newItem>
+<button type="button" (click)="addNewItem(newItem.value)">Add to parent's list</button>
+
+
+2.  Decorate a property with @Output() and a method  addNewItem.
+
+   The following example newItemEvent @Output() has a type of EventEmitter, 
+   which means it's an event.
+
+   import { Output, EventEmitter } from '@angular/core';
+
+   export class ItemOutputComponent {
+
+   @Output() newItemEvent = new EventEmitter<string>();
+
+    addNewItem(value: string) {
+    this.newItemEvent.emit(value);
+  }
+}
+
+
+### Configuring the parent component
+
+
+ts
+
+export class AppComponent {
+  items = ['item1', 'item2', 'item3', 'item4'];
+
+  addItem(newItem: string) {
+    this.items.push(newItem);
+  }
+}
+
+html
+
+The event binding, (newItemEvent)='addItem($event)', connects the event in the child, newItemEvent, to the method in the parent, addItem().
+
+<app-item-output (newItemEvent)="addItem($event)"></app-item-output>
+
+
+<ul>
+  <li *ngFor="let item of items">{{item}}</li>
+</ul>
+ 
 
 
 
